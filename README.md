@@ -1,7 +1,7 @@
 # Empire Command — Releases
 
 Official Windows installers and auto-update files for **Empire Command**,
-published by Empire Software LLC.
+published by Imperius Global.
 
 - Download the latest `Empire Command Setup <version>.exe` from
   [Releases](../../releases/latest).
